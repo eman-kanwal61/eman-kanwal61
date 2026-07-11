@@ -1,26 +1,26 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0524,50:2d1b69,100:6a0dad&height=280&section=header&text=Eman%20Kanwal&fontSize=60&fontColor=e0d4ff&animation=fadeIn&fontAlignY=38&desc=Full%20Stack%20%26%20Agentic%20AI%20Developer%20%7C%20Automation%20Engineer&descAlignY=55&descSize=18" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0f0524,50:2d1b69,100:6a0dad&amp;height=280&amp;section=header&amp;text=Eman%20Kanwal&amp;fontSize=60&amp;fontColor=e0d4ff&amp;animation=fadeIn&amp;fontAlignY=38&amp;desc=Full%20Stack%20%26%20Agentic%20AI%20Developer%20%7C%20Automation%20Engineer&amp;descAlignY=55&amp;descSize=18" width="100%"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=3000&pause=800&color=B18CFF&center=true&vCenter=true&width=650&lines=Building+Agentic+AI+Systems+%26+Automations;n8n+Workflow+Automation+Enthusiast;Full+Stack+Developer+%7C+HTML+CSS+PHP+Flutter;Learning+Machine+Learning%2C+One+Model+at+a+Time" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=600&amp;size=26&amp;duration=3000&amp;pause=800&amp;color=B18CFF&amp;center=true&amp;vCenter=true&amp;width=650&amp;lines=Building+Agentic+AI+Systems+%26+Automations;n8n+Workflow+Automation+Enthusiast;Full+Stack+Developer+%7C+HTML+CSS+PHP+Flutter;Learning+Machine+Learning%2C+One+Model+at+a+Time" alt="Typing SVG" />
 
 <br/>
 
-<img src="https://img.shields.io/badge/BS-Computer%20Science-6a0dad?style=for-the-badge&logo=googlescholar&logoColor=white&labelColor=0f0524"/>
-<img src="https://img.shields.io/badge/Location-Faisalabad%2C%20Pakistan-2d1b69?style=for-the-badge&logo=googlemaps&logoColor=white&labelColor=0f0524"/>
+<img src="https://img.shields.io/badge/BS-Computer%20Science-6a0dad?style=for-the-badge&amp;logo=googlescholar&amp;logoColor=white&amp;labelColor=0f0524"/>
+<img src="https://img.shields.io/badge/Location-Faisalabad%2C%20Pakistan-2d1b69?style=for-the-badge&amp;logo=googlemaps&amp;logoColor=white&amp;labelColor=0f0524"/>
 
 <br/><br/>
 
-<a href="https://github.com/eman-kanwal61/eman-portfolio"><img src="https://img.shields.io/badge/Portfolio-8A2BE2?style=for-the-badge&logo=vercel&logoColor=white&labelColor=0f0524"/></a>
-<a href="https://linkedin.com/in/eman-kanwal-62673634a"><img src="https://img.shields.io/badge/LinkedIn-6a0dad?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0f0524"/></a>
-<a href="mailto:ekanwal247@gmail.com"><img src="https://img.shields.io/badge/Email-4B0082?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0f0524"/></a>
-<a href="https://github.com/eman-kanwal61"><img src="https://img.shields.io/badge/GitHub-2d1b69?style=for-the-badge&logo=github&logoColor=white&labelColor=0f0524"/></a>
+<a href="https://github.com/eman-kanwal61/eman-portfolio"><img src="https://img.shields.io/badge/Portfolio-8A2BE2?style=for-the-badge&amp;logo=vercel&amp;logoColor=white&amp;labelColor=0f0524"/></a>
+<a href="https://linkedin.com/in/eman-kanwal-62673634a"><img src="https://img.shields.io/badge/LinkedIn-6a0dad?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white&amp;labelColor=0f0524"/></a>
+<a href="mailto:ekanwal247@gmail.com"><img src="https://img.shields.io/badge/Email-4B0082?style=for-the-badge&amp;logo=gmail&amp;logoColor=white&amp;labelColor=0f0524"/></a>
+<a href="https://github.com/eman-kanwal61"><img src="https://img.shields.io/badge/GitHub-2d1b69?style=for-the-badge&amp;logo=github&amp;logoColor=white&amp;labelColor=0f0524"/></a>
 
 <br/><br/>
 
-<img src="https://komarev.com/ghpvc/?username=eman-kanwal61&style=for-the-badge&color=6a0dad&labelColor=0f0524" alt="Profile Views"/>
-<img src="https://img.shields.io/github/followers/eman-kanwal61?style=for-the-badge&color=6a0dad&labelColor=0f0524&logo=github" alt="Followers"/>
-<img src="https://img.shields.io/github/stars/eman-kanwal61?style=for-the-badge&color=6a0dad&labelColor=0f0524&logo=github" alt="Stars"/>
+<img src="https://komarev.com/ghpvc/?username=eman-kanwal61&amp;style=for-the-badge&amp;color=6a0dad&amp;labelColor=0f0524" alt="Profile Views"/>
+<img src="https://img.shields.io/github/followers/eman-kanwal61?style=for-the-badge&amp;color=6a0dad&amp;labelColor=0f0524&amp;logo=github" alt="Followers"/>
+<img src="https://img.shields.io/github/stars/eman-kanwal61?style=for-the-badge&amp;color=6a0dad&amp;labelColor=0f0524&amp;logo=github" alt="Stars"/>
 
 </div>
 
@@ -30,7 +30,7 @@
 
 ## <img src="https://img.shields.io/badge/-About%20Me-6a0dad?style=flat-square" /> About Me
 
-I'm a **Computer Science student** at the University of Agriculture, Faisalabad, working as an **Agentic AI & Full Stack Developer** with a strong focus on **AI automation and workflow design**.
+I'm a **Computer Science student** at the University of Agriculture, Faisalabad, working as an **Agentic AI &amp; Full Stack Developer** with a strong focus on **AI automation and workflow design**.
 
 I build **agentic AI applications, conversational chatbots, and voice-based assistants**, and design **automated workflows using n8n**, connecting AI models with real-world tools like WhatsApp and Twilio. Alongside AI work, I develop **responsive web applications** with HTML, CSS, JavaScript, React.js, and PHP, and build **Android/Flutter apps**. I'm also actively learning the fundamentals and algorithms of **Machine Learning**, applying them in real projects such as handwritten character recognition.
 
@@ -42,10 +42,10 @@ I build **agentic AI applications, conversational chatbots, and voice-based assi
 
 **Open To:**
 
-<img src="https://img.shields.io/badge/Internships-6a0dad?style=flat-square&labelColor=0f0524"/>
-<img src="https://img.shields.io/badge/Freelance%20Projects-6a0dad?style=flat-square&labelColor=0f0524"/>
-<img src="https://img.shields.io/badge/AI%20Automation%20Collaborations-6a0dad?style=flat-square&labelColor=0f0524"/>
-<img src="https://img.shields.io/badge/Full%20Stack%20Development%20Roles-6a0dad?style=flat-square&labelColor=0f0524"/>
+<img src="https://img.shields.io/badge/Internships-6a0dad?style=flat-square&amp;labelColor=0f0524"/>
+<img src="https://img.shields.io/badge/Freelance%20Projects-6a0dad?style=flat-square&amp;labelColor=0f0524"/>
+<img src="https://img.shields.io/badge/AI%20Automation%20Collaborations-6a0dad?style=flat-square&amp;labelColor=0f0524"/>
+<img src="https://img.shields.io/badge/Full%20Stack%20Development%20Roles-6a0dad?style=flat-square&amp;labelColor=0f0524"/>
 
 <br/>
 
@@ -55,26 +55,26 @@ I build **agentic AI applications, conversational chatbots, and voice-based assi
 
 **Languages**
 
-<img src="https://skillicons.dev/icons?i=python,js,java,cpp,php&theme=dark"/>
+<img src="https://skillicons.dev/icons?i=python,js,java,cpp,php&amp;theme=dark"/>
 
 **Frontend**
 
-<img src="https://skillicons.dev/icons?i=react,html,css,js&theme=dark"/>
+<img src="https://skillicons.dev/icons?i=react,html,css,js&amp;theme=dark"/>
 
 **Mobile Development**
 
-<img src="https://skillicons.dev/icons?i=flutter,dart,androidstudio,java&theme=dark"/>
+<img src="https://skillicons.dev/icons?i=flutter,dart,androidstudio,java&amp;theme=dark"/>
 
-**Backend & Databases**
+**Backend &amp; Databases**
 
-<img src="https://skillicons.dev/icons?i=php,mysql&theme=dark"/>
+<img src="https://skillicons.dev/icons?i=php,mysql&amp;theme=dark"/>
 
-**AI, Automation & Tooling**
+**AI, Automation &amp; Tooling**
 
-<img src="https://skillicons.dev/icons?i=py,git,github,vscode&theme=dark"/>
-<img src="https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white"/>
-<img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white"/>
-<img src="https://img.shields.io/badge/Twilio-F22F46?style=flat-square&logo=twilio&logoColor=white"/>
+<img src="https://skillicons.dev/icons?i=py,git,github,vscode&amp;theme=dark"/>
+<img src="https://img.shields.io/badge/n8n-EA4B71?style=flat-square&amp;logo=n8n&amp;logoColor=white"/>
+<img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&amp;logo=streamlit&amp;logoColor=white"/>
+<img src="https://img.shields.io/badge/Twilio-F22F46?style=flat-square&amp;logo=twilio&amp;logoColor=white"/>
 
 <br/>
 
@@ -88,8 +88,8 @@ I build **agentic AI applications, conversational chatbots, and voice-based assi
 |---|:---:|---|
 | **Agentic AI Development** | ⭐⭐⭐⭐☆ | Building AI agents for conversation, voice, and task automation |
 | **n8n Workflow Automation** | ⭐⭐⭐⭐☆ | Designing automated pipelines connecting AI models with real-world apps |
-| **AI Chatbots & Voice Agents** | ⭐⭐⭐⭐☆ | Conversational AI, speech processing, automated response handling |
-| **Machine Learning Fundamentals** | ⭐⭐⭐☆☆ | Core ML algorithms, image preprocessing, model training & evaluation |
+| **AI Chatbots &amp; Voice Agents** | ⭐⭐⭐⭐☆ | Conversational AI, speech processing, automated response handling |
+| **Machine Learning Fundamentals** | ⭐⭐⭐☆☆ | Core ML algorithms, image preprocessing, model training &amp; evaluation |
 | **API Integrations (Twilio, WhatsApp)** | ⭐⭐⭐☆☆ | Connecting AI systems with messaging and communication platforms |
 
 </div>
@@ -165,7 +165,7 @@ An AI assistant integrated with Twilio for automated WhatsApp messaging and supp
 | Category | Detail |
 |---|---|
 | **Stack** | Twilio API, Python, Automation Workflows |
-| **Focus** | Automated WhatsApp messaging & support |
+| **Focus** | Automated WhatsApp messaging &amp; support |
 | **Status** | Completed |
 | **Repository** | [github.com/eman-kanwal61](https://github.com/eman-kanwal61) |
 
@@ -183,7 +183,7 @@ An AI tool built to analyze and track user focus and productivity patterns.
 | Category | Detail |
 |---|---|
 | **Stack** | Python, Streamlit, Data Analysis |
-| **Focus** | Productivity & focus pattern tracking |
+| **Focus** | Productivity &amp; focus pattern tracking |
 | **Status** | Completed |
 | **Repository** | [github.com/eman-kanwal61](https://github.com/eman-kanwal61) |
 
@@ -210,7 +210,7 @@ A foundational chatbot project applying core conversational AI and NLP concepts.
 </details>
 
 <details>
-<summary><b>🟣 Letter & Character Recognition</b></summary>
+<summary><b>🟣 Letter &amp; Character Recognition</b></summary>
 
 <br/>
 
@@ -266,28 +266,28 @@ Delivering custom web and software solutions for clients on a freelance basis.
 
 **Harvard University**
 
-<img src="https://img.shields.io/badge/CS50x%20Puzzle%20Day%202026-A51C30?style=for-the-badge&logo=harvarduniversity&logoColor=white"/>
+<img src="https://img.shields.io/badge/CS50x%20Puzzle%20Day%202026-A51C30?style=for-the-badge&amp;logo=harvarduniversity&amp;logoColor=white"/>
 
-**Workshops & Training**
+**Workshops &amp; Training**
 
-<img src="https://img.shields.io/badge/Cybersecurity%20Workshop%20--%20Tech%20Hub%20Faisalabad-6a0dad?style=for-the-badge&labelColor=0f0524"/>
-<img src="https://img.shields.io/badge/1--Hour%20NLP%20Workshop%20--%20Nexus%20AI-6a0dad?style=for-the-badge&labelColor=0f0524"/>
+<img src="https://img.shields.io/badge/Cybersecurity%20Workshop%20--%20Tech%20Hub%20Faisalabad-6a0dad?style=for-the-badge&amp;labelColor=0f0524"/>
+<img src="https://img.shields.io/badge/1--Hour%20NLP%20Workshop%20--%20Nexus%20AI-6a0dad?style=for-the-badge&amp;labelColor=0f0524"/>
 
 **University of Agriculture, Faisalabad**
 
-<img src="https://img.shields.io/badge/Tech%20Certification-2d1b69?style=for-the-badge&labelColor=0f0524"/>
+<img src="https://img.shields.io/badge/Tech%20Certification-2d1b69?style=for-the-badge&amp;labelColor=0f0524"/>
 
 **Volunteer Recognition**
 
-<img src="https://img.shields.io/badge/Shaukat%20Khanum%20Memorial%20Cancer%20Hospital-2d1b69?style=for-the-badge&labelColor=0f0524"/>
+<img src="https://img.shields.io/badge/Shaukat%20Khanum%20Memorial%20Cancer%20Hospital-2d1b69?style=for-the-badge&amp;labelColor=0f0524"/>
 
 <br/>
 
 ---
 
-## <img src="https://img.shields.io/badge/-Digital%20%26%20Creative%20Skills-6a0dad?style=flat-square" /> Digital & Creative Skills
+## <img src="https://img.shields.io/badge/-Digital%20%26%20Creative%20Skills-6a0dad?style=flat-square" /> Digital &amp; Creative Skills
 
-<img src="https://img.shields.io/badge/Canva%20Designing-6a0dad?style=for-the-badge&logo=canva&logoColor=white&labelColor=0f0524"/>
+<img src="https://img.shields.io/badge/Canva%20Designing-6a0dad?style=for-the-badge&amp;logo=canva&amp;logoColor=white&amp;labelColor=0f0524"/>
 
 <br/>
 
@@ -297,10 +297,10 @@ Delivering custom web and software solutions for clients on a freelance basis.
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=eman-kanwal61&show_icons=true&theme=radical&hide_border=true&bg_color=0f0524&title_color=b18cff&icon_color=b18cff&text_color=e0d4ff" width="49%"/>
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=eman-kanwal61&theme=radical&hide_border=true&background=0f0524&stroke=b18cff&ring=6a0dad&fire=8a2be2" width="49%"/>
+<img src="https://github-readme-stats.vercel.app/api?username=eman-kanwal61&amp;show_icons=true&amp;theme=radical&amp;hide_border=true&amp;bg_color=0f0524&amp;title_color=b18cff&amp;icon_color=b18cff&amp;text_color=e0d4ff" width="49%"/>
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=eman-kanwal61&amp;theme=radical&amp;hide_border=true&amp;background=0f0524&amp;stroke=b18cff&amp;ring=6a0dad&amp;fire=8a2be2" width="49%"/>
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=eman-kanwal61&layout=compact&theme=radical&hide_border=true&bg_color=0f0524&title_color=b18cff&text_color=e0d4ff" width="49%"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=eman-kanwal61&amp;layout=compact&amp;theme=radical&amp;hide_border=true&amp;bg_color=0f0524&amp;title_color=b18cff&amp;text_color=e0d4ff" width="49%"/>
 
 </div>
 
@@ -312,7 +312,7 @@ Delivering custom web and software solutions for clients on a freelance basis.
 
 <div align="center">
 
-<img src="https://github-profile-trophy.vercel.app/?username=eman-kanwal61&theme=radical&no-frame=true&column=7&margin-w=10&margin-h=10"/>
+<img src="https://github-profile-trophy.vercel.app/?username=eman-kanwal61&amp;theme=radical&amp;no-frame=true&amp;column=7&amp;margin-w=10&amp;margin-h=10"/>
 
 </div>
 
@@ -324,7 +324,7 @@ Delivering custom web and software solutions for clients on a freelance basis.
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=eman-kanwal61&theme=redical&bg_color=0f0524&color=b18cff&line=6a0dad&point=e0d4ff&hide_border=true"/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=eman-kanwal61&amp;theme=redical&amp;bg_color=0f0524&amp;color=b18cff&amp;line=6a0dad&amp;point=e0d4ff&amp;hide_border=true"/>
 
 </div>
 
@@ -375,10 +375,10 @@ Open To:
 
 <div align="center">
 
-<a href="mailto:ekanwal247@gmail.com"><img src="https://img.shields.io/badge/Gmail-4B0082?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-<a href="https://linkedin.com/in/eman-kanwal-62673634a"><img src="https://img.shields.io/badge/LinkedIn-6a0dad?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-<a href="https://github.com/eman-kanwal61"><img src="https://img.shields.io/badge/GitHub-2d1b69?style=for-the-badge&logo=github&logoColor=white"/></a>
-<a href="https://github.com/eman-kanwal61/eman-portfolio"><img src="https://img.shields.io/badge/Portfolio-8A2BE2?style=for-the-badge&logo=vercel&logoColor=white"/></a>
+<a href="mailto:ekanwal247@gmail.com"><img src="https://img.shields.io/badge/Gmail-4B0082?style=for-the-badge&amp;logo=gmail&amp;logoColor=white"/></a>
+<a href="https://linkedin.com/in/eman-kanwal-62673634a"><img src="https://img.shields.io/badge/LinkedIn-6a0dad?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white"/></a>
+<a href="https://github.com/eman-kanwal61"><img src="https://img.shields.io/badge/GitHub-2d1b69?style=for-the-badge&amp;logo=github&amp;logoColor=white"/></a>
+<a href="https://github.com/eman-kanwal61/eman-portfolio"><img src="https://img.shields.io/badge/Portfolio-8A2BE2?style=for-the-badge&amp;logo=vercel&amp;logoColor=white"/></a>
 
 </div>
 
@@ -390,6 +390,6 @@ Open To:
 
 *"Automation is not about replacing effort — it's about amplifying intention."*
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6a0dad,50:2d1b69,100:0f0524&height=150&section=footer" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:6a0dad,50:2d1b69,100:0f0524&amp;height=150&amp;section=footer" width="100%"/>
 
 </div>
